@@ -17,9 +17,9 @@ Leaderboard for the Vietnamese Legal Retrieval Embedding Benchmark (143 queries,
 
 Follow instruction in this reposity https://github.com/NLP-KD-Lab-TDTU/TDTU-ViLegalREB-eval-code
 
-## Paper
+## Paper Abstract
 
-> TBA
+Retrieving governing statutory provisions for citizen inquiries requires distinguishing rules that directly resolve an issue from supporting legal context and topical keyword matches. We introduce TDTU-ViLegalREB, a fine-grained Vietnamese statute retrieval benchmark comprising 143 reformulated queries across 27 legal categories and 6,131 graded query--provision judgments over 3,029,670 chunks from 91,406 normative documents. Benchmark construction combines citation extraction from advisory answers, query reformulation with tri-model auditing, dual-source candidate mining via lexical and dense retrieval, multi-model consensus grading, and selective expert adjudication. Evaluating lexical and dense bi-encoders under full-corpus and two-stage regimes shows that BM25 achieves the highest nDCG@10 (36.22), whereas dense bi-encoders achieve superior top-100 candidate recall (up to 69.98 Recall@100 for GreenNode-E5) and earlier first-relevant-hit retrieval under two-stage reranking (up to 46.45 MRR@10 for mE5-instruct). Cross-benchmark comparisons contrast performance on an established legal retrieval dataset with zero-shot transfer to reformulated queries and a larger, fine-grained corpus. The dataset, evaluation code, and leaderboard are publicly available at https://huggingface.co/datasets/NLP-KD-Lab-TDTU/TDTU-ViLegalREB.
 
 ## Citation
 
